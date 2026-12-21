@@ -4,7 +4,7 @@ A hands-on Jupyter notebook repository for practicing, testing, and revising cor
 
 ## Repository Contents
 
-- [`Untitled7.ipynb`](./Untitled7.ipynb) — Interactive practice notebook covering NumPy fundamentals with executable code cells and saved outputs.
+- [`numpy.ipynb`](./Untitled7.ipynb) — Interactive practice notebook covering NumPy fundamentals with executable code cells and saved outputs.
 - [`README.md`](./README.md) — Overview, topic breakdown, execution instructions, and why NumPy matters in modern AI/ML.
 - [`.gitignore`](./.gitignore) — Standard Python and Jupyter ignore rules (including `.ipynb_checkpoints/`).
 
