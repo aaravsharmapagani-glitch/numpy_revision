@@ -86,5 +86,6 @@ Even as modern AI workflows revolve around high-level deep learning frameworks, 
 - **Data Engineering, Evaluation, and Prototyping**: Real-world ML workflows rely heavily on NumPy under the hood—for preprocessing tabular and image arrays, computing loss metrics and evaluation scores, managing numerical precision (`float32`, `float16`, `int16`), and prototyping custom algorithms before porting them to accelerators.
 
 Mastering NumPy turns "magic tensor shapes" into clear, predictable math—making every AI library you use faster to learn and easier to debug.
-And there are more things may be more things are not in this numpy.ipynb notebook but you can explore the numpy with the help of Ai 
+
+And there are more things may be they are not in this numpy.ipynb notebook but you can explore the numpy with the help of Ai 
 and i will also try to add more things (may be in another repo)
